@@ -1,0 +1,12 @@
+{
+  "_comment": "STUB answers for the offline demo. Not captured from a live Jev call.",
+  "answers": {
+    "inputs_complete": {"type": "noul", "noul": 0.82},
+    "route": {
+      "type": "choice",
+      "choice": "data-runner",
+      "confidence": 0.77,
+      "probabilities": {"data-runner": 0.77, "docs-writer": 0.23}
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "deterministic_verdict": "PASS",
+  "exit_code": 0,
+  "findings": [],
+  "flag_sources": [],
+  "inputs": [
+    {
+      "algo": "md5",
+      "name": "orders.csv",
+      "path": "data/orders.csv",
+      "status": "ok"
+    },
+    {
+      "algo": "md5",
+      "name": "rollup.py",
+      "path": "scripts/rollup.py",
+      "status": "ok"
+    },
+    {
+      "algo": "md5",
+      "name": "regions.json",
+      "path": "config/regions.json",
+      "status": "ok"
+    }
+  ],
+  "routing": null,
+  "second_look": {
+    "client": "replay",
+    "confidence": null,
+    "inputs_complete": 0.82,
+    "model": "jev-1.16.0",
+    "reason": null,
+    "status": "ran",
+    "threshold": 0.5,
+    "verdict": "PASS"
+  },
+  "task": "examples/pass/task.md",
+  "tool": "jev-preflight",
+  "verdict": "PASS",
+  "version": "0.1.0"
+}

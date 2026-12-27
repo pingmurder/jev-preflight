@@ -1,0 +1,56 @@
+{
+  "deterministic_verdict": "FLAG",
+  "exit_code": 1,
+  "findings": [
+    {
+      "code": "MISSING_FILE",
+      "input": "regions.json",
+      "kind": "deterministic",
+      "message": "declared input does not exist: config/regions.json"
+    },
+    {
+      "code": "JEV_INPUTS_INCOMPLETE",
+      "kind": "advisory",
+      "message": "Jev second look: inputs_complete=0.21 is below threshold 0.50; re-check the declared inputs against the task (advisory, does not fail the check)"
+    }
+  ],
+  "flag_sources": [
+    "deterministic",
+    "advisory"
+  ],
+  "inputs": [
+    {
+      "algo": "md5",
+      "name": "orders.csv",
+      "path": "data/orders.csv",
+      "status": "ok"
+    },
+    {
+      "algo": "md5",
+      "name": "rollup.py",
+      "path": "scripts/rollup.py",
+      "status": "ok"
+    },
+    {
+      "algo": "md5",
+      "name": "regions.json",
+      "path": "config/regions.json",
+      "status": "missing"
+    }
+  ],
+  "routing": null,
+  "second_look": {
+    "client": "replay",
+    "confidence": null,
+    "inputs_complete": 0.21,
+    "model": "jev-1.16.0",
+    "reason": null,
+    "status": "ran",
+    "threshold": 0.5,
+    "verdict": "FLAG"
+  },
+  "task": "examples/flag/task.md",
+  "tool": "jev-preflight",
+  "verdict": "FLAG",
+  "version": "0.1.0"
+}

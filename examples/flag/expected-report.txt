@@ -1,0 +1,12 @@
+jev-preflight 0.1.0  task: examples/flag/task.md
+VERDICT: FLAG  (deterministic: FLAG; second look: FLAG)
+Inputs (3 declared):
+  ok             data/orders.csv
+  ok             scripts/rollup.py
+  missing        config/regions.json
+Findings:
+  [deterministic] MISSING_FILE: declared input does not exist: config/regions.json
+  [advisory] JEV_INPUTS_INCOMPLETE: Jev second look: inputs_complete=0.21 is below threshold 0.50; re-check the declared inputs against the task (advisory, does not fail the check)
+Second look: model jev-1.16.0 (replay) inputs_complete=0.21 threshold=0.50 -> FLAG (advisory)
+Routing: inert (fewer than 2 orchestrators configured)
+Exit code: 1

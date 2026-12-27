@@ -1,0 +1,27 @@
+{
+  "manifest": {
+    "format": "inputs-v1",
+    "base_dir": null
+  },
+  "completeness": {
+    "reference_extensions": [
+      "py", "js", "ts", "go", "rs", "java", "sh", "sql", "ipynb",
+      "json", "jsonl", "yaml", "yml", "toml", "csv", "tsv", "parquet",
+      "txt", "md", "cfg", "ini", "lock"
+    ],
+    "ignore_references": []
+  },
+  "jev": {
+    "enabled": true,
+    "endpoint": "https://api.typesafe.ai/v1/systemone",
+    "model": "jev-1.16.0",
+    "api_key_env": "TYPESAFE_API_KEY",
+    "env_file": null,
+    "timeout_seconds": 30,
+    "inputs_complete_threshold": 0.5
+  },
+  "routing": {
+    "log_path": "jev-preflight-routing.jsonl",
+    "orchestrators": []
+  }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+*.env
+# The root .env ships with a placeholder key and is tracked on purpose.
+# Replace the placeholder locally; never commit a real key.
+!/.env
+jev-preflight-routing.jsonl
+examples/routing/routing-log.jsonl

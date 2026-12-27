@@ -1,0 +1,9 @@
+{
+  "routing": {
+    "log_path": "routing-log.jsonl",
+    "orchestrators": [
+      {"name": "data-runner", "notes": "Runs scripts over tabular data files and produces CSV or JSON outputs."},
+      {"name": "docs-writer", "notes": "Drafts and edits prose documents; does not execute code."}
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+jev-preflight 0.1.0  task: examples/pass/task.md
+VERDICT: PASS  (deterministic: PASS; second look: PASS)
+Inputs (3 declared):
+  ok             data/orders.csv
+  ok             scripts/rollup.py
+  ok             config/regions.json
+Findings: none
+Second look: model jev-1.16.0 (replay) inputs_complete=0.82 threshold=0.50 -> PASS
+Routing: inert (fewer than 2 orchestrators configured)
+Exit code: 0
